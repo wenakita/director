@@ -1,0 +1,2 @@
+@openzeppelin/=src/interfaces/oz/
+@uniswap/=src/interfaces/uniswap/

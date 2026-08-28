@@ -1,0 +1,63 @@
+{
+  "chainId": 4663,
+  "chain": "Robinhood",
+  "rpc": "https://rpc.mainnet.chain.robinhood.com",
+  "explorer": "https://robinhoodchain.blockscout.com",
+  "launchTx": "0xe8dd2e69fd79f612bbc68b83738757f962c4f501559a4bc784114ae920b04fd8",
+  "compiler": "solc 0.8.30 (0x081e)",
+  "sourceStatus": "bytecode-recovered",
+  "contracts": {
+    "Director": {
+      "address": "0xD83e60217b6FAEa5BE388A50Ee3663585AA3aBA2",
+      "role": "launch entry",
+      "verified": false,
+      "runtimeBytes": 15490,
+      "metadataIpfs": "Qmen2aSTYx9z7uT6GEjUSFGHRPLJESyL9LMwp66KKCf6ry",
+      "owner": "0x023A3d49dC01b5C5C34e01E1Dfa15fc12e72a829",
+      "authority": "0x7CDaC8aEdb77791fA976a62C5b96aAe5B30eFf50",
+      "defaultOperator": "0x2a9D3578A9a7F927c3C59C475ceB6FaEDD1f9767"
+    },
+    "RoomRegistry": {
+      "address": "0x69b90d76ed482c9f2b28bd5a7c325049c9bb225f",
+      "role": "helper / registry",
+      "verified": false,
+      "runtimeBytes": 1558,
+      "metadataIpfs": "QmamGVmVN8AqKbfyt2m3rQ53VwHyehLMFntoM7o2Lsp6dj",
+      "owner": "0x023A3d49dC01b5C5C34e01E1Dfa15fc12e72a829",
+      "provisioner": "0xD83e60217b6FAEa5BE388A50Ee3663585AA3aBA2"
+    },
+    "RoomFeeSplitterFactory": {
+      "address": "0x0B2CCD4C0d0962BFA77cE3058927d561C5673189",
+      "role": "child factory / splitter deployer",
+      "verified": false,
+      "runtimeBytes": 12607,
+      "metadataIpfs": "Qme8rr1Ei8yF39y3qJz9xq7ByWREPitZbZaDehDeBxLtpB",
+      "createdBy": "0xD83e60217b6FAEa5BE388A50Ee3663585AA3aBA2"
+    },
+    "RoomFeeSplitter": {
+      "address": "0xc3a353e6635d80446e9942f4dfc795aaaf64004a",
+      "role": "per-token fee splitter (PONSU room 2)",
+      "verified": false,
+      "runtimeBytes": 9990,
+      "metadataIpfs": "QmVhZCYHiyqVAS5iG1Yu98XCT6xM5REK5LjmghWJ5Fyc6A",
+      "roomId": 2,
+      "token": "0xDe94F5156b751A49bF05b791E15805295838A1FA",
+      "pool": "0xc97d13aA5e86E9B53255e866531257f7B8337Ab0",
+      "quote": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "positionTokenId": 839499,
+      "creatorBps": 3500,
+      "platformBps": 1500,
+      "creatorRecipient": "0xa9116d556decC1f3F480e0BF9AB8B44889792521",
+      "operator": "0x2a9D3578A9a7F927c3C59C475ceB6FaEDD1f9767",
+      "deployer": "0x0B2CCD4C0d0962BFA77cE3058927d561C5673189",
+      "registry": "0x69b90d76ed482c9f2b28bd5a7c325049c9bb225f"
+    }
+  },
+  "uniswapSkipped": {
+    "UERC20Factory": "0x000000e200088D55C39a11F609E5F667729ad49b",
+    "UniswapV3Factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+    "NonfungiblePositionManager": "0x73991a25C818Bf1f1128dEAaB1492D45638DE0D3",
+    "SwapRouter": "0x0B6678e34C44CBBa84399ab56a855a3C06d82425",
+    "USDG": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+  }
+}
